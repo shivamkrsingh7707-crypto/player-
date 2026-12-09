@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.VeloxPlayer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0E1015</item>
+        <item name="android:navigationBarColor">#0E1015</item>
+        <item name="android:windowBackground">#0E1015</item>
+    </style>
+
+    <style name="Theme.VeloxPlayer.Fullscreen" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">#000000</item>
+    </style>
+</resources>
