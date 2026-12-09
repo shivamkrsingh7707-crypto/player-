@@ -45,6 +45,7 @@ import com.velox.player.util.formatDuration
 import kotlinx.coroutines.delay
 import kotlin.math.abs
 
+@OptIn(UnstableApi::class)
 enum class ResizeModeOption(val label: String, val mode: Int) {
     FIT("Fit", AspectRatioFrameLayout.RESIZE_MODE_FIT),
     FILL("Fill", AspectRatioFrameLayout.RESIZE_MODE_FILL),
