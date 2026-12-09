@@ -2,7 +2,7 @@ package com.velox.player.player
 
 import android.media.AudioManager
 import android.view.Window
-import androidx.annotation.OptIn
+import androidx.annotation.OptIn as AndroidxOptIn
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
@@ -45,7 +45,7 @@ import com.velox.player.util.formatDuration
 import kotlinx.coroutines.delay
 import kotlin.math.abs
 
-@OptIn(UnstableApi::class)
+@AndroidxOptIn(UnstableApi::class)
 enum class ResizeModeOption(val label: String, val mode: Int) {
     FIT("Fit", AspectRatioFrameLayout.RESIZE_MODE_FIT),
     FILL("Fill", AspectRatioFrameLayout.RESIZE_MODE_FILL),
@@ -54,7 +54,8 @@ enum class ResizeModeOption(val label: String, val mode: Int) {
     FIXED_WIDTH("4:3", AspectRatioFrameLayout.RESIZE_MODE_FIXED_WIDTH)
 }
 
-@OptIn(UnstableApi::class, ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class)
+@AndroidxOptIn(UnstableApi::class)
 @Composable
 fun PlayerScreen(
     player: ExoPlayer,
@@ -483,7 +484,7 @@ fun PlayerScreen(
     }
 }
 
-@OptIn(UnstableApi::class)
+@AndroidxOptIn(UnstableApi::class)
 @Composable
 private fun TracksBottomSheetContent(
     tracks: Tracks,
